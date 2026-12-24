@@ -16,8 +16,8 @@ import org.springframework.amqp.rabbit.retry.MessageRecoverer;
 import org.springframework.amqp.support.converter.MessageConverter;
 import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.beans.factory.support.DefaultListableBeanFactory;
-import org.springframework.boot.amqp.autoconfigure.RabbitListenerRetrySettingsCustomizer;
-import org.springframework.boot.amqp.autoconfigure.RabbitProperties;
+import org.springframework.boot.rabbitmq.autoconfigure.RabbitListenerRetrySettingsCustomizer;
+import org.springframework.boot.rabbitmq.autoconfigure.RabbitProperties;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnClass;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
@@ -33,7 +33,7 @@ import org.springframework.util.Assert;
 import java.util.Map;
 
 /**
- * 配置RabbitMQ  注解驱动端点 org.springframework.boot.amqp.autoconfigure.RabbitAnnotationDrivenConfiguration
+ * 配置RabbitMQ  注解驱动端点 org.springframework.boot.rabbitmq.autoconfigure.RabbitAnnotationDrivenConfiguration
  * 提前初始化RabbitListenerContainerFactory对象修改方法com.emily.infrastructure.rabbitmq.annotation.RabbitListenerAnnotationBeanPostProcessor#resolveContainerFactory
  *
  * @author Emily

@@ -19,7 +19,7 @@ public class DataRabbitEnvironmentPostProcessor implements EnvironmentPostProces
         if (StringUtils.isNotBlank(excludes)) {
             excludes += ",";
         }
-        excludes += "org.springframework.boot.amqp.autoconfigure.RabbitAutoConfiguration";
+        excludes += "org.springframework.boot.rabbitmq.autoconfigure.RabbitAutoConfiguration";
         environment.getSystemProperties().put("spring.autoconfigure.exclude", excludes);
 
     }

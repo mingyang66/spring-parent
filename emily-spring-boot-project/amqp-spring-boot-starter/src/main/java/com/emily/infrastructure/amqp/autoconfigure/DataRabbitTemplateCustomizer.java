@@ -3,8 +3,8 @@ package com.emily.infrastructure.amqp.autoconfigure;
 import org.jspecify.annotations.NonNull;
 import org.springframework.amqp.core.MessagePostProcessor;
 import org.springframework.amqp.rabbit.core.RabbitTemplate;
-import org.springframework.boot.amqp.autoconfigure.RabbitProperties;
-import org.springframework.boot.amqp.autoconfigure.RabbitTemplateCustomizer;
+import org.springframework.boot.rabbitmq.autoconfigure.RabbitProperties;
+import org.springframework.boot.rabbitmq.autoconfigure.RabbitTemplateCustomizer;
 
 /**
  * 自定义RabbitTemplate属性设置回调类

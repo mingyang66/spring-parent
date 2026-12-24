@@ -8,8 +8,8 @@ import org.apache.commons.lang3.StringUtils;
 import org.springframework.amqp.core.MessagePostProcessor;
 import org.springframework.amqp.rabbit.core.RabbitTemplate;
 import org.springframework.beans.factory.support.DefaultListableBeanFactory;
-import org.springframework.boot.amqp.autoconfigure.RabbitProperties;
-import org.springframework.boot.amqp.autoconfigure.RabbitTemplateCustomizer;
+import org.springframework.boot.rabbitmq.autoconfigure.RabbitProperties;
+import org.springframework.boot.rabbitmq.autoconfigure.RabbitTemplateCustomizer;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.context.ApplicationContext;
@@ -20,7 +20,7 @@ import java.util.Map;
 
 /**
  * 客户端发送消息监听器配置相关
- * org.springframework.boot.amqp.autoconfigure.RabbitAutoConfiguration.RabbitTemplateConfiguration
+ * org.springframework.boot.rabbitmq.autoconfigure.RabbitAutoConfiguration.RabbitTemplateConfiguration
  *
  * @author :  Emily
  * @since :  2025/12/21 下午2:28

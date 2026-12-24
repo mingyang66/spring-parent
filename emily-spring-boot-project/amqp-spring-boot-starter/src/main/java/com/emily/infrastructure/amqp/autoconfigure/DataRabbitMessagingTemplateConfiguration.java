@@ -6,7 +6,7 @@ import org.apache.commons.lang3.StringUtils;
 import org.springframework.amqp.rabbit.core.RabbitMessagingTemplate;
 import org.springframework.amqp.rabbit.core.RabbitTemplate;
 import org.springframework.beans.factory.support.DefaultListableBeanFactory;
-import org.springframework.boot.amqp.autoconfigure.RabbitProperties;
+import org.springframework.boot.rabbitmq.autoconfigure.RabbitProperties;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnClass;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnSingleCandidate;
@@ -19,7 +19,7 @@ import java.util.Map;
 
 
 /**
- * org.springframework.boot.amqp.autoconfigure.RabbitAutoConfiguration.RabbitMessagingTemplateConfiguration
+ * org.springframework.boot.rabbitmq.autoconfigure.RabbitAutoConfiguration.RabbitMessagingTemplateConfiguration
  *
  * @author Emily
  * @since Created in 2022/6/8 4:24 下午

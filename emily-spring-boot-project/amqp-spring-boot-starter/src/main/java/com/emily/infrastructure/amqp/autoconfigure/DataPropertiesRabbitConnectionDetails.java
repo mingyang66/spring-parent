@@ -2,8 +2,8 @@ package com.emily.infrastructure.amqp.autoconfigure;
 
 
 import org.jspecify.annotations.Nullable;
-import org.springframework.boot.amqp.autoconfigure.RabbitConnectionDetails;
-import org.springframework.boot.amqp.autoconfigure.RabbitProperties;
+import org.springframework.boot.rabbitmq.autoconfigure.RabbitConnectionDetails;
+import org.springframework.boot.rabbitmq.autoconfigure.RabbitProperties;
 import org.springframework.boot.ssl.SslBundle;
 import org.springframework.boot.ssl.SslBundles;
 import org.springframework.util.Assert;
@@ -13,7 +13,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * org.springframework.boot.amqp.autoconfigure.PropertiesRabbitConnectionDetails
+ * org.springframework.boot.rabbitmq.autoconfigure.PropertiesRabbitConnectionDetails
  * 适配RabbitProperties到RabbitConnectionDetails
  */
 public class DataPropertiesRabbitConnectionDetails implements RabbitConnectionDetails {

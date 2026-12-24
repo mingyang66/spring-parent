@@ -13,7 +13,7 @@ import org.springframework.amqp.rabbit.connection.ConnectionNameStrategy;
 import org.springframework.amqp.rabbit.connection.RabbitConnectionFactoryBean;
 import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.beans.factory.support.DefaultListableBeanFactory;
-import org.springframework.boot.amqp.autoconfigure.*;
+import org.springframework.boot.rabbitmq.autoconfigure.*;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean;
 import org.springframework.boot.ssl.SslBundles;
 import org.springframework.context.ApplicationContext;
@@ -28,7 +28,7 @@ import java.util.Map;
 
 /**
  * Rabbit工厂创建器 参考：{@link RabbitAutoConfiguration} RabbitConnectionFactoryCreator
- * org.springframework.boot.amqp.autoconfigure.RabbitAutoConfiguration.RabbitConnectionFactoryCreator
+ * org.springframework.boot.rabbitmq.autoconfigure.RabbitAutoConfiguration.RabbitConnectionFactoryCreator
  *
  * @author Emily
  * @since Created in 2022/6/6 9:54 上午

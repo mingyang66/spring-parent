@@ -5,7 +5,7 @@ import org.springframework.amqp.rabbit.connection.RabbitConnectionFactoryBean;
 import org.springframework.boot.ssl.SslBundle;
 
 /**
- * org.springframework.boot.amqp.autoconfigure.SslBundleRabbitConnectionFactoryBean
+ * org.springframework.boot.rabbitmq.autoconfigure.SslBundleRabbitConnectionFactoryBean
  *
  * @author :  Emily
  * @since :  2025/12/4 下午5:39

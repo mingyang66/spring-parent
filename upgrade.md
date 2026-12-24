@@ -19,8 +19,8 @@ Bug Fixes
 
 Dependency Upgrades
 
-1. spring-boot Upgrade to 4.1.1;
-2. spring-cloud Upgrade to 2025.1.3;
+1. spring-boot Upgrade to 4.2.1;
+2. spring-cloud Upgrade to 2026.0.1;
 3. mybatis-spring-boot-starter Upgrade to 4.1.0;
 4. spring-shell-dependencies Upgrade to 4.0.3;
 5. 
